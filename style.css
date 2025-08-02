@@ -1,0 +1,80 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background: #00091a;
+    color: #fff;
+    padding: 0 20px;
+    height: 100vh;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+main .container {
+    padding: 20px;
+    margin: 0 auto;
+}
+
+main h1 {
+    font-size: 3.5rem;
+}
+
+main #cronometro {
+    font-size: 3.5rem;
+    color: #00e6e6;
+    margin: 30px 0;
+}
+
+main .botoes {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+}
+
+main .botoes #botaoIniciarParar {
+    background-color: #53ff1a;
+    font-size: 1.3rem;
+    font-weight: 500;
+    padding: 10px 18px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: background-color .3s ease;
+}
+
+main .botoes #botaoIniciarParar:hover {
+    background-color: #40df0b;
+}
+
+main .botoes #botaoIniciarParar:active {
+    transform: scale(0.96);
+}
+
+main .botoes #botaoResetar {
+    background-color: #ff0000;
+    font-size: 1.2rem;
+    font-weight: 500;
+    padding: 10px 18px;
+    color: #fff;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: background-color .3s ease;
+}
+
+main .botoes #botaoResetar:hover {
+    background-color: #e00404;
+}
+
+main .botoes #botaoResetar:active {
+    transform: scale(0.96);
+}
